@@ -1,141 +1,29 @@
-<div align="center">
+# Omar Belal
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Omar%20Belal&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=.NET%20Developer%20%7C%20Flutter%20Dev%20%7C%20Software%20Engineer&descAlignY=58&descSize=17" />
+**.NET backend developer** — ASP.NET Core, EF Core, SQL Server, JWT. Final-year IT student at
+October 6 Technological University, graduating 2027, in Giza, Egypt.
 
+I came to software from operations: I ran three warehouses, then led a 15-person shift at Amazon
+Now handling around 900 orders a day. That is where I learned to trace why the numbers go wrong,
+and it is what I build software to do now.
 
-<br/>
+## What I'm building
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omar-belal-3006b8354)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/omar.belal.737)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarbelall2019@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omarbelal23)
+**[MediCore](https://github.com/omarbelal23/Hospital-Management-System)** — a hospital management
+API: 76 endpoints behind admin, doctor and patient portals, JWT roles enforced on the server,
+appointment booking with overlap checks, 65 xUnit tests, and a React client.
+[Live demo](https://medicore-clinic.runasp.net)
 
-<img src="https://komarev.com/ghpvc/?username=omarbelal23&color=7c3aed&style=for-the-badge&label=Profile+Views" />
+**[Miyar](https://github.com/omarbelal23/Miyar)** — a calibration management system for a
+device-maintenance operation: a 444-device register, calibration records with their measurement
+points and results, numbered certificates with QR verification, due-date alerts, and Excel and
+PDF exports.
 
-</div>
+## Stack
 
----
+C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server · JWT · Clean Architecture · xUnit ·
+Git and GitHub Actions · React · Flutter (earlier projects)
 
-## 💫 About Me
+## Elsewhere
 
-```csharp
-var omar = new Developer
-{
-    Name        = "Omar Belal",
-    University  = "6 October Technological University – IT Department",
-    Grade       = "Distinction (3 Years Straight) 🏆",
-    Location    = "Cairo, Egypt 🇪🇬",
-    Focus       = new[] { "ASP.NET Core", "Clean Architecture", "EF Core", "JWT" },
-    Mobile      = new[] { "Flutter", "Dart", "Firebase" },
-    Goal        = "Professional Backend Developer 🚀",
-    OpenTo      = "Collaborating on .NET & Flutter Projects",
-    FunFact     = "Started with Flutter → Fell in love with Backend ❤️"
-};
-```
-
----
-
-## 🔥 What I'm Up To
-
-- 🔭 Building **production-ready backend applications** with **.NET**
-- 🌱 Deep-diving into **Clean Architecture**, **EF Core**, **REST APIs** & **JWT Auth**
-- 📱 Previously built: **Fruit Store App** & **Hotel & Flight Booking App** with Flutter
-- 🎓 **Distinction** all 3 years @ 6 October Technological University — Faculty of Industrial Technology & Energy
-- 👥 Open to collaborate on **.NET**, **ASP.NET Core**, and **Flutter** projects
-- 💬 Ask me about: `C#` · `.NET` · `ASP.NET Core` · `Flutter` · `OOP` · `DSA`
-- ⚡ Fun fact: My Flutter journey gave me the strongest dev foundation before I went full backend
-
----
-
-## 💻 Tech Stack
-
-### 🟣 Backend & .NET Core
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Swagger](https://img.shields.io/badge/Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-
-### 🔵 Mobile & Frontend
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-
-### 🗄️ Databases
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
-
-### 🟡 Other Languages
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
-
-### ⚙️ DevOps & Tools
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-
-### 📊 Data & Analytics
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=omarbelal23&theme=tokyonight&hide_border=true&stroke=7c3aed&ring=7c3aed&fire=06b6d4&currStreakLabel=06b6d4&background=0d1117&dates=8b949e" alt="GitHub Streak" />
-
-</div>
-
-
-
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbelal23/omarbelal23/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omarbelal23/omarbelal23/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/omarbelal23/omarbelal23/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-
-</div>
+[LinkedIn](https://linkedin.com/in/omar-belal-3006b8354) · [omarbelall2019@gmail.com](mailto:omarbelall2019@gmail.com)
